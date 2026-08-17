@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-logo="https://i.imgur.com/2A4E9qB.png" group-title="News",Al Jazeera Arabic
+https://live-hls-web-aje.akamaized.net/custom/aljazeera/arabic/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="AlArabiya.sa" tvg-logo="https://i.imgur.com/rQ0Y0bS.png" group-title="News",Al Arabiya
+https://live.alarabiya.net/alarabiya/live/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCArabic.uk" tvg-logo="https://i.imgur.com/REuN9RR.png" group-title="News",BBC Arabic
+https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
+
+#EXTINF:-1 tvg-id="Dubai1.ae" tvg-logo="https://i.imgur.com/v8tT9XZ.png" group-title="General",Dubai TV
+https://dubaichannel.akamaized.net/hls/live/2012345/dubaitv/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="DubaiSports1.ae" tvg-logo="https://i.imgur.com/uR3V51S.png" group-title="Sports",Dubai Sports 1
+https://dubaichannel.akamaized.net/hls/live/2012346/dubaisports1/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="AbuDhabiTV.ae" tvg-logo="https://i.imgur.com/k91L1MN.png" group-title="General",Abu Dhabi TV
+https://admdlive-lh.akamaihd.net/i/adtv_1@328122/index_1000_av-p.m3u8
+
+#EXTINF:-1,Almajd 09
+http://nettv.cx:8000/enj3aqag85/5yypkrn662/118358
